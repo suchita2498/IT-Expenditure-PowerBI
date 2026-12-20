@@ -1,6 +1,7 @@
 IT Expenditure Analysis | Power BI
 
 Project Overview
+
 This project analyzes IT expenditure across business areas, regions, IT functions, and cost categories. The interactive Power BI dashboard compares actual, forecasted, and planned expenditure to identify budget deviations, major cost drivers, and opportunities for cost optimization.
 
 Tools & Technologies
@@ -30,4 +31,5 @@ Key Insights
 - December records the highest actual expenditure.
 
 Conclusion
+
 The dashboard enables stakeholders to monitor IT spending, investigate budget deviations, identify cost optimization opportunities, and support data-driven financial planning.
